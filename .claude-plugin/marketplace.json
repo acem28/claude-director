@@ -1,0 +1,25 @@
+{
+  "name": "claude-director",
+  "description": "Director: an honest AI co-founder for Claude Code that researches, challenges, plans and runs the right team, with a founder dashboard.",
+  "owner": {
+    "name": "acem28",
+    "url": "https://github.com/acem28"
+  },
+  "plugins": [
+    {
+      "name": "director",
+      "source": "./",
+      "description": "Turns an idea into a verified result: sizes the task, researches, challenges, plans with honest estimates, runs the smallest effective team, and gates delivery on evidence and your approval.",
+      "version": "0.3.2",
+      "category": "productivity",
+      "keywords": [
+        "orchestration",
+        "agents",
+        "planning",
+        "verification",
+        "approvals",
+        "dashboard"
+      ]
+    }
+  ]
+}

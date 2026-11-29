@@ -1,0 +1,21 @@
+name: test
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  mod:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Pinned: the mod API is early access. Bump deliberately and re-run the tests.
+      - run: npm install -g @anthropic-ai/claude-code@2.1.295
+      - name: Validate
+        run: claude plugin validate .
+      - name: Test
+        run: claude plugin test .

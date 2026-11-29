@@ -1,0 +1,22 @@
+{
+  "name": "director",
+  "version": "0.3.2",
+  "description": "An honest AI co-founder for Claude Code. It sizes each task, researches what it doesn't know, challenges weak ideas, plans with honest estimates, runs the smallest effective team of agents, and proves the result with evidence. You keep the final say on anything consequential.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "acem28",
+    "url": "https://github.com/acem28"
+  },
+  "homepage": "https://github.com/acem28/claude-director#readme",
+  "repository": "https://github.com/acem28/claude-director",
+  "keywords": [
+    "orchestration",
+    "agents",
+    "planning",
+    "research",
+    "verification",
+    "approvals",
+    "dashboard",
+    "founder"
+  ]
+}

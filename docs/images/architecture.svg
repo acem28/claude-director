@@ -1,0 +1,58 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1250' height='456' viewBox='0 0 1250 456'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#475569'/></marker></defs>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='30' y='38' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='20' font-weight='700' fill='#0f172a'>Director: architecture</text>
+<text x='145.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>OWNER</text>
+<rect x='30' y='227.0' width='230' height='64' rx='10' fill='#eef2ff' stroke='#6366f1' stroke-width='1.5'/>
+<text x='145.0' y='254.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>You</text>
+<text x='145.0' y='273.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>/director, approvals, budget</text>
+<text x='465.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>MOD RUNTIME (HOOKS)</text>
+<rect x='350' y='137.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='164.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>register.tsx</text>
+<text x='465.0' y='183.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>registers hooks, agents, tools</text>
+<rect x='350' y='227.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='254.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Policy engine</text>
+<text x='465.0' y='273.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>policy.ts: gates every tool call</text>
+<rect x='350' y='317.0' width='230' height='64' rx='10' fill='#ecfeff' stroke='#0891b2' stroke-width='1.5'/>
+<text x='465.0' y='344.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Director tools</text>
+<text x='465.0' y='363.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>plan_submit, assign, evidence ...</text>
+<text x='785.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>AGENTS</text>
+<rect x='670' y='92.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='119.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Researchers</text>
+<text x='785.0' y='138.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>read-only, web + files</text>
+<rect x='670' y='182.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='209.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Director</text>
+<text x='785.0' y='228.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>sizes, challenges, plans</text>
+<rect x='670' y='272.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='299.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Leads / workers</text>
+<text x='785.0' y='318.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>one git worktree each</text>
+<rect x='670' y='362.0' width='230' height='64' rx='10' fill='#f0fdf4' stroke='#16a34a' stroke-width='1.5'/>
+<text x='785.0' y='389.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Checker + security</text>
+<text x='785.0' y='408.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>grade with evidence</text>
+<text x='1105.0' y='78' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='12' font-weight='600' fill='#64748b' letter-spacing='1'>MEMORY + UI</text>
+<rect x='990' y='137.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='164.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Evidence ledger</text>
+<text x='1105.0' y='183.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>ledger.ts: labelled claims</text>
+<rect x='990' y='227.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='254.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>.director/ files</text>
+<text x='1105.0' y='273.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>project.json, state, reports</text>
+<rect x='990' y='317.0' width='230' height='64' rx='10' fill='#fff7ed' stroke='#ea580c' stroke-width='1.5'/>
+<text x='1105.0' y='344.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='14' font-weight='600' fill='#0f172a'>Dashboard</text>
+<text x='1105.0' y='363.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='11.5' fill='#475569'>React UI in the host (ui.tsx)</text>
+<path d='M260 259.0 C305.0 259.0 305.0 169.0 350 169.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='305.0' y='208.0' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>/director</text>
+<path d='M465.0 201.0 C465.0 201.0 465.0 227.0 465.0 227.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M465.0 291.0 C465.0 291.0 465.0 317.0 465.0 317.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M580 349.0 C625.0 349.0 625.0 214.0 670 214.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M785.0 182.0 C785.0 182.0 785.0 156.0 785.0 156.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='793.0' y='173.0' text-anchor='start' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>research</text>
+<path d='M785.0 246.0 C785.0 246.0 785.0 272.0 785.0 272.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='793.0' y='263.0' text-anchor='start' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>work orders</text>
+<path d='M785.0 336.0 C785.0 336.0 785.0 362.0 785.0 362.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M580 259.0 C625.0 259.0 625.0 304.0 670 304.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='625.0' y='275.5' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>allow / ask / block</text>
+<path d='M900 394.0 C945.0 394.0 945.0 169.0 990 169.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='945.0' y='275.5' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='10.5' fill='#334155' paint-order='stroke' stroke='#fff' stroke-width='4'>evidence</text>
+<path d='M1105.0 201.0 C1105.0 201.0 1105.0 227.0 1105.0 227.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M1105.0 291.0 C1105.0 291.0 1105.0 317.0 1105.0 317.0' fill='none' stroke='#475569' stroke-width='1.4' marker-end='url(#a)'/>
+</svg>
